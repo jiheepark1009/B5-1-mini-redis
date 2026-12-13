@@ -1,0 +1,29 @@
+SET name "Alice Kim"
+GET name
+SET age 30
+EXISTS name
+DBSIZE
+KEYS
+EXPIRE name 10
+TTL name
+TTL age
+TTL nothing
+SET name Bob
+TTL name
+INFO memory
+CONFIG SET maxmemory 20
+SET city Seoul
+GET age
+SET job engineer
+KEYS
+INFO memory
+SET huge "this value is definitely longer than twenty bytes"
+GET
+FOO bar
+EXPIRE age abc
+CONFIG SET maxmemory abc
+DEL age
+DEL age
+SUBSCRIBE news
+PUBLISH news "hello"
+quit

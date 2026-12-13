@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+.vscode/
+.claude/
+
+# 개인 평가 대비 노트 (저장소에 올리지 않음, 로컬 전용)
+_private/
